@@ -1,16 +1,21 @@
 **Hi, I'm Ganiya**
 
-**Technical Support Engineer | PostgreSQL | Open-Source Triage**
+**Technical Support Engineer | Customer Support**
 
-I have 3+ years of experience in customer operations, data auditing, and technical QA. I recently completed the **Google IT Support Professional Certificate**, where I built a strong foundation in Linux command-line navigation and networking fundamentals.
+I have 3+ years of experience in customer operations, technical issue investigation, and data auditing in e-commerce and insurtech.
+
+I recently completed the **Google IT Support Professional Certificate**, where I built a strong foundation in Linux command-line navigation and networking fundamentals.
 
 I build simulated database environments, triage bugs in open-source projects, and translate complex system issues into plain-English guidance.
 
 **Tech & Tools I Work With**
 
-* **Databases:** PostgreSQL, MySQL
-* **Support & Triage:** GitHub Issues, Linux/Unix Command Line, Networking Fundamentals
-* **Currently Learning:** JavaScript, Python, API Integrations
+* **Databases & Technical Foundations:** PostgreSQL, HTTP, RESTAPI, DNS & JSON fundamentals, HTML & CSS, Linux command-line navigation.
+ 
+* **Support & Triage:** GitHub Issues, Linux/Unix Command Line, HTTP, RESTAPI, Networking Fundamentals.
+  
+* **Tools & Collaboration:** Chrome DevTools, GitHub, Supabase SQL Editor, HoduCC, Slack, Jira.
+
 
 **Featured Proof of Work**
 
@@ -20,10 +25,7 @@ I build simulated database environments, triage bugs in open-source projects, an
 
 **Currently Working On**
 
-* Deepening my PostgreSQL knowledge and practicing complex SQL queries.
-* Learning JavaScript to better understand API integrations and frontend troubleshooting.
-* Contributing to the Supabase open-source community.
-* Working on Customer Pulse
+* **Customer Pulse** - A simulated support ticket dashboard that allows users to submit bug reports, upload screenshots, and track their status in real time.
 
 **Connect With Me**
 
