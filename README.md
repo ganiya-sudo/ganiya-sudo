@@ -17,7 +17,7 @@ I recently completed the Google IT Support Professional Certificate, building a 
 
 ### 🚀 Featured Proof of Work
 
-#### 📂 [Open-Source Bug Triage & Verification](https://github.com/ganiya-sudo/triage)
+#### 📂 [Open-Source Bug Triage & Verification](https://github.com/ganiya-sudo/triage-reports)
 A log of my open-source bug triage work. I reproduce reported issues, collect diagnostic evidence, and validate community fixes. 
 *   **Key Skill Demonstrated:** Writing clear reproduction steps, capturing Expected vs. Actual behavior, and communicating with engineering teams.
 
