@@ -25,8 +25,8 @@ A log of my open-source bug triage work. I reproduce reported issues, collect di
 Standard Operating Procedures (SOPs) for investigating common billing tickets, including failed payments, invoice disputes, and payment extensions.
 *   **Key Skill Demonstrated:** Process documentation, de-escalation strategies, and systematic investigation.
 
-#### 🗄️ [SQL Diagnostics: From Basic to PRO](https://github.com/ganiya-sudo/SQL-Diagnostics-From-Basic-to-PRO)
-A complete log of my SQL database engineering journey, tracking my progression from basic filtering to advanced multi-table infrastructure diagnostics.
+#### 🗄️ [SQL Support Diagnostics](https://github.com/ganiya-sudo/sql-support-diagnostics)
+A practical log of my SQL learning journey, focused on the queries a Technical Support Engineer actually needs.
 
 #### 🛠️ [REST API Troubleshooting & HTTP Diagnostics](https://github.com/ganiya-sudo/rest-api-troubleshooting-http-diagnostics)
 Using Chrome DevTools to inspect requests and responses, HTTP status codes, JSON payloads, and systematic API issue resolution.
@@ -34,7 +34,7 @@ Using Chrome DevTools to inspect requests and responses, HTTP status codes, JSON
 ---
 
 ### 📝 Technical Writing
-*   [How I Troubleshoot Slow Queries in PostgreSQL](#) *(https://lnkd.in/p/d3Xgf8VD)* - A breakdown of database performance tuning using `EXPLAIN ANALYZE`, index creation, and query execution plans.
+*   [How I Troubleshoot Slow Queries in PostgreSQL](https://www.linkedin.com/pulse/how-i-troubleshoot-slow-queries-postgresql-using-ganiya-durojaiye-0jzkf/) - A breakdown of database performance tuning using `EXPLAIN ANALYZE`, index creation, and query execution plans.
 
 ### 🚧 Currently Working On
 *   **Customer Pulse:** A simulated support ticket dashboard that allows users to submit bug reports, upload screenshots, and track their status in real time.
@@ -42,4 +42,4 @@ Using Chrome DevTools to inspect requests and responses, HTTP status codes, JSON
 ---
 
 ### 📫 Connect with Me
-*   **LinkedIn:** [in/ganiya-duro](https://www.linkedin.com/in/ganiya-duro/) *(assuming this is your link!)*
+*   **LinkedIn:** [in/ganiya-duro](https://www.linkedin.com/in/ganiya-duro/)
