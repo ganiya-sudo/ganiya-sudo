@@ -21,6 +21,9 @@ I recently completed the Google IT Support Professional Certificate, building a 
 A log of my open-source bug triage work. I reproduce reported issues, collect diagnostic evidence, and validate community fixes. 
 *   **Key Skill Demonstrated:** Writing clear reproduction steps, capturing Expected vs. Actual behavior, and communicating with engineering teams.
 
+### 🌟 Open Source Contributions
+*   **[Supabase](https://github.com/supabase/supabase):** Submitted a Pull Request to fix grammar and readability in the Auth error code documentation, adapting to strict style guides based on automated code review. [View PR #54534](https://github.com/supabase/supabase/pull/54534)
+
 #### 📘 [Billing Troubleshooting Runbooks](https://github.com/ganiya-sudo/billing-troubleshooting-runbooks)
 Standard Operating Procedures (SOPs) for investigating common billing tickets, including failed payments, invoice disputes, and payment extensions.
 *   **Key Skill Demonstrated:** Process documentation, de-escalation strategies, and systematic investigation.
