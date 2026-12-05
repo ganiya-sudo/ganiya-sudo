@@ -12,6 +12,8 @@ I recently completed the Google IT Support Professional Certificate, building a 
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![HTTP](https://img.shields.io/badge/HTTP%20Diagnostics-4B32C3?style=for-the-badge&logo=curl&logoColor=white)
 
 ---
 
