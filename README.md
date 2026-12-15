@@ -8,11 +8,12 @@ I recently completed the Google IT Support Professional Certificate, building a 
 
 ### 🛠️ Tech & Tools I Work With
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+![Zendesk](https://img.shields.io/badge/ZENDESK-03363D?style=for-the-badge&logo=zendesk&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/CHROME%20DEVTOOLS-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![HTTP](https://img.shields.io/badge/HTTP%20Diagnostics-4B32C3?style=for-the-badge&logo=curl&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
 
 ---
 
