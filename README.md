@@ -17,7 +17,18 @@ I recently completed the Google IT Support Professional Certificate, building a 
 
 ---
 
-### 🚀 Featured Proof of Work
+## 🚀 Featured Project: Customer Pulse
+
+### [Customer Pulse](https://github.com/ganiya-sudo/customer-pulse)
+A live Customer Experience & Support Operations Pulse Dashboard that measures customer confidence, prioritizes high-risk tickets, builds structured engineering escalations, and spots recurring support patterns.
+
+🔗 **Live Demo:** [getcustomerpulse.lovable.app](https://getcustomerpulse.lovable.app)
+
+![Customer Pulse Preview](https://raw.githubusercontent.com/ganiya-sudo/customer-pulse/main/assets/pulse-dashboard.png)
+
+---
+
+### 📂 Other Proof of Work
 
 #### 📂 [Open-Source Bug Triage & Verification](https://github.com/ganiya-sudo/triage-reports)
 A log of my open-source bug triage work. I reproduce reported issues, collect diagnostic evidence, and validate community fixes. 
@@ -37,15 +48,6 @@ A practical log of my SQL learning journey, focused on the queries a Technical S
 Using Chrome DevTools to inspect requests and responses, HTTP status codes, JSON payloads, and systematic API issue resolution.
 
 ---
-
-## 🚀 Featured Project
-
-### [Customer Pulse](https://github.com/ganiya-sudo/customer-pulse)
-A live Customer Experience & Support Operations Pulse Dashboard that measures customer confidence, prioritizes high-risk tickets, builds structured engineering escalations, and spots recurring support patterns.
-
-🔗 **Live Demo:** [getcustomerpulse.lovable.app](https://getcustomerpulse.lovable.app)
-
-![Customer Pulse Preview](https://raw.githubusercontent.com/ganiya-sudo/customer-pulse/main/assets/pulse-dashboard.png)
 
 ### 📝 Technical Writing
 *   [How I Troubleshoot Slow Queries in PostgreSQL](https://www.linkedin.com/pulse/how-i-troubleshoot-slow-queries-postgresql-using-ganiya-durojaiye-0jzkf/) - A breakdown of database performance tuning using `EXPLAIN ANALYZE`, index creation, and query execution plans.
