@@ -38,11 +38,17 @@ Using Chrome DevTools to inspect requests and responses, HTTP status codes, JSON
 
 ---
 
+## 🚀 Featured Project
+
+### [Customer Pulse](https://github.com/ganiya-sudo/customer-pulse)
+A live Customer Experience & Support Operations Pulse Dashboard that measures customer confidence, prioritizes high-risk tickets, builds structured engineering escalations, and spots recurring support patterns.
+
+🔗 **Live Demo:** [getcustomerpulse.lovable.app](https://getcustomerpulse.lovable.app)
+
+![Customer Pulse Preview](https://raw.githubusercontent.com/ganiya-sudo/customer-pulse/main/assets/pulse-dashboard.png)
+
 ### 📝 Technical Writing
 *   [How I Troubleshoot Slow Queries in PostgreSQL](https://www.linkedin.com/pulse/how-i-troubleshoot-slow-queries-postgresql-using-ganiya-durojaiye-0jzkf/) - A breakdown of database performance tuning using `EXPLAIN ANALYZE`, index creation, and query execution plans.
-
-### 🚧 Currently Working On
-*   **Customer Pulse:** A simulated support ticket dashboard that allows users to submit bug reports, upload screenshots, and track their status in real time.
 
 ---
 
