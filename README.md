@@ -24,8 +24,16 @@ A live Customer Experience & Support Operations Pulse Dashboard that measures cu
 
 🔗 **Live Demo:** [getcustomerpulse.lovable.app](https://getcustomerpulse.lovable.app)
 
-![Customer Pulse Preview](https://raw.githubusercontent.com/ganiya-sudo/customer-pulse/main/assets/pulse-dashboard.png)
+<p align="center">
+<img width="1920" height="1080" alt="customer-pulse-banner" src="https://github.com/user-attachments/assets/15f9b69e-efdf-41b4-b661-3c76f5b45e9d" /></p>
 
+<h1 align="center">Customer Pulse</h1>
+
+<p align="center">
+  <strong>A Customer Experience & Support Operations Pulse Dashboard</strong><br/>
+  <a href="https://getcustomerpulse.lovable.app"><img src="https://img.shields.io/badge/Live%20Demo-getcustomerpulse.lovable.app-blue?style=for-the-badge" /></a>
+  <a href="https://github.com/ganiya-sudo/customer-pulse"><img src="https://img.shields.io/badge/GitHub-Repo-black?style=for-the-badge&logo=github" /></a>
+</p>
 ---
 
 ### 📂 Other Proof of Work
