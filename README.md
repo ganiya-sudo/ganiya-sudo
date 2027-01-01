@@ -47,10 +47,10 @@ Standard Operating Procedures (SOPs) for investigating common billing tickets, i
 *   **Key Skill Demonstrated:** Process documentation, de-escalation strategies, and systematic investigation.
 
 #### 🗄️ [SQL Support Diagnostics](https://github.com/ganiya-sudo/sql-support-diagnostics)
-A practical log of my SQL learning journey, focused on the queries a Technical Support Engineer actually needs.
+* A practical log of my SQL learning journey, focused on the queries a Technical Support Engineer actually needs.
 
 #### 🛠️ [REST API Troubleshooting & HTTP Diagnostics](https://github.com/ganiya-sudo/rest-api-troubleshooting-http-diagnostics)
-Using Chrome DevTools to inspect requests and responses, HTTP status codes, JSON payloads, and systematic API issue resolution.
+* Using Chrome DevTools to inspect requests and responses, HTTP status codes, JSON payloads, and systematic API issue resolution.
 
 ---
 
